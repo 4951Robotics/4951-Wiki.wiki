@@ -24,4 +24,5 @@ If you do not have an account for Github go to the [sign up page](https://github
 ## Setting up Intellij
 
 [Set up your Github account in Intellij](https://www.jetbrains.com/help/idea/manage-projects-hosted-on-github.html)
+
 [Install the FRC Intellij plugin](https://gitlab.com/Javaru/frc-intellij-idea-plugin/wikis/Getting%20Started/3-FRC-Plugin-Installation)
